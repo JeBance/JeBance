@@ -1,33 +1,11 @@
-# 👋 Hi, I'm Oleg
+# 👋 Hi, I'm Oleg.
 
-I build minimalistic, autonomous, and portable digital tools.  
-Microservices, utilities, mobile‑first projects, and small web products that work without infrastructure and require no maintenance.
+⚡ I build minimalistic, autonomous, and portable digital tools. My focus is on creating microservices, mobile-first utilities, and small web products that operate independently without heavy infrastructure or constant maintenance.
 
----
+🛠 I work primarily with HTML, CSS, JavaScript, PHP, Python, and Object Pascal. My approach is "vanilla-first," prioritizing clean architecture, minimal dependencies, and portable code that can run anywhere and adapt to any environment.
 
-## 🧩 What I do
-- autonomous microservices  
-- mobile‑first tools  
-- minimalistic web projects  
-- experiments and prototypes  
-- digital products that live on their own  
+🚀 My ultimate goal is to cultivate an ecosystem of small, self-sufficient digital products. I believe in the power of simplicity and autonomy, crafting experiments and prototypes that live on their own and solve real-world problems efficiently.
 
----
+#
 
-## 🛠 Tech stack
-**HTML, CSS, JavaScript, PHP, Object Pascal, Basic, Python**  
-Vanilla‑first. Minimal dependencies. Portable code.
-
----
-
-## 📦 Principles
-- simplicity  
-- autonomy  
-- portability  
-- clean architecture  
-- no unnecessary dependencies  
-
----
-
-## 🚀 Goal
-To build an ecosystem of small, self‑sufficient digital products.
+![footer](img/footer.webp)
