@@ -4,6 +4,12 @@
 <code><img height="40" width="40" src="img/css.png"/></code>
 <code><img height="40" width="40" src="img/nodejs.png"/></code>
 <code><img height="40" width="40" src="img/javascript.png"/></code>
+<code><img height="40" width="40" src="img/apache.png"/></code>
+<code><img height="40" width="40" src="img/nginx.png"/></code>
+<code><img height="40" width="40" src="img/php.png"/></code>
+<code><img height="40" width="40" src="img/git.png"/></code>
+<code><img height="40" width="40" src="img/npm.webp"/></code>
+
 
 # 👋 Hi, I'm Oleg.
 
