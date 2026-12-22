@@ -1,3 +1,10 @@
+<code><img height="40" width="40" src="img/ubuntu.png"/></code>
+<code><img height="40" width="40" src="img/python.png"/></code>
+<code><img height="40" width="40" src="img/html.png"/></code>
+<code><img height="40" width="40" src="img/css.png"/></code>
+<code><img height="40" width="40" src="img/nodejs.png"/></code>
+<code><img height="40" width="40" src="img/javascript.png"/></code>
+
 # 👋 Hi, I'm Oleg.
 
 ⚡ I build minimalistic, autonomous, and portable digital tools. My focus is on creating microservices, mobile-first utilities, and small web products that operate independently without heavy infrastructure or constant maintenance.
